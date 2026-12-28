@@ -526,7 +526,7 @@ bool D3D12Hook::hook() {
 void D3D12Hook::hook_impl() {
     spdlog::info("Initializing hooks");
 
-    hook_streamline();
+    // TEMP DIAGNOSTIC: Skip Streamline interception.
 
     m_present_hook.reset();
     m_swapchain_hook.reset();
